@@ -1,5 +1,25 @@
 package org.example;
 
+/*
+ Exercise (OOP-Encapsulation)
+ - Create Account Class
+
+ Account
+ -id:String
+ -name:String
+ -balance:int = 0
+
+ +Account(String id, String name)
+ +Account(String id, String name, int balance)
+ +getID():String
+ +getName():String
+ +getBalance():int
+ +credit(amount:int):int
+ +debit(amount:int):int
+ +transferTo(Account another, int amount):int
+ +toString():String
+*/
+
 public class Account {
     private String id;
     private String name;

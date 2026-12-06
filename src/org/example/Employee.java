@@ -1,5 +1,22 @@
 package org.example;
 
+/*
+ - Create Employee Class
+
+ Employee
+ -id:String
+ -name:String
+ -salary:int
+
+ +Employee(String id, String name, int salary)
+ +getID():String
+ +getName():String
+ +getSalary():int
+ +getAnnualSalary():int
+ +raisedSalary(int percent):int
+ +toString():String
+*/
+
 public class Employee {
     private String id;
     private String name;
