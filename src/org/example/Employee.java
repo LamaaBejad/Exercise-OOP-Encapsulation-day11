@@ -28,6 +28,20 @@ public class Employee {
         this.salary = salary;
     }
 
+    public void setId (String id){
+        this.id = id;
+    }
+
+    public void setName (String name){
+        this.name = name;
+    }
+
+    public void setSalary (int salary){
+        this.salary = salary;
+    }
+
+
+
     public String getID() {
         return id;
     }
@@ -51,6 +65,7 @@ public class Employee {
 
 
     public String toString() {
+
         return "Employee[id=" + id + ", name=" + name + ", salary=" + salary + "]";
     }
 }
